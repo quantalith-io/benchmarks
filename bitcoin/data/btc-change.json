@@ -1,0 +1,38 @@
+{
+  "schema": "quantalith.pqsb.change.v1",
+  "status": "PASS",
+  "network": "regtest",
+  "nodeVersion": "/Satoshi:32.1.0/",
+  "peers": 0,
+  "authorLevel": 64,
+  "independentEncryptedLocks": 2,
+  "backupsVerifiedBeforeFunding": true,
+  "swappedCredentialsRejected": true,
+  "protectedChangeSats": 1999998000,
+  "changeRestoredFromBackup": true,
+  "primaryPaymentIntact": true,
+  "useReservations": 2,
+  "receipts": [
+    {
+      "inputIndex": 0,
+      "outputs": 2,
+      "attempts": 2151,
+      "vbytes": 1223,
+      "feeSats": 2000,
+      "modifiedDestinationRejected": true,
+      "confirmed": true
+    },
+    {
+      "inputIndex": 1,
+      "outputs": 1,
+      "attempts": 4227,
+      "vbytes": 1180,
+      "feeSats": 2000,
+      "modifiedDestinationRejected": true,
+      "confirmed": true
+    }
+  ],
+  "totalSyntheticFeeSats": 4000,
+  "productionEnabled": false,
+  "payoutsConventional": true
+}

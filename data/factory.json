@@ -1,0 +1,44 @@
+[
+  {
+    "name": "create-source",
+    "legacyGas": 166767,
+    "eventGas": 168731,
+    "delta": 1964
+  },
+  {
+    "name": "create-independent",
+    "legacyGas": 162831,
+    "eventGas": 164795,
+    "delta": 1964
+  },
+  {
+    "name": "create-destination",
+    "legacyGas": 162831,
+    "eventGas": 162831,
+    "delta": 0
+  },
+  {
+    "name": "create-final",
+    "legacyGas": 166767,
+    "eventGas": 168731,
+    "delta": 1964
+  },
+  {
+    "name": "send-restored",
+    "legacyGas": 1868219,
+    "eventGas": 1868219,
+    "delta": 0
+  },
+  {
+    "name": "send-erc20",
+    "legacyGas": 1869355,
+    "eventGas": 1869355,
+    "delta": 0
+  },
+  {
+    "name": "send-erc721",
+    "legacyGas": 1871928,
+    "eventGas": 1871928,
+    "delta": 0
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "operations": [
+    {
+      "name": "send-native",
+      "lean": 293930,
+      "calldataBytes": 6212,
+      "ml65Cached": 1246686,
+      "ml65CachedCalldata": 3876
+    },
+    {
+      "name": "send-erc20",
+      "lean": 279178,
+      "calldataBytes": 6244,
+      "ml65Cached": 1235768,
+      "ml65CachedCalldata": 3908
+    },
+    {
+      "name": "send-erc721",
+      "lean": 288037,
+      "calldataBytes": 6244,
+      "ml65Cached": 1241286,
+      "ml65CachedCalldata": 3908
+    },
+    {
+      "name": "rotation-queue",
+      "lean": 384419,
+      "calldataBytes": 6276,
+      "ml65Cached": 1339631,
+      "ml65CachedCalldata": 3940
+    },
+    {
+      "name": "rotation-finalize",
+      "lean": 281879,
+      "calldataBytes": 6180,
+      "ml65Cached": 1236631,
+      "ml65CachedCalldata": 3844
+    },
+    {
+      "name": "recovery-queue",
+      "lean": 404262,
+      "calldataBytes": 6276,
+      "ml65Cached": 1359864,
+      "ml65CachedCalldata": 3940
+    },
+    {
+      "name": "recovery-finalize",
+      "lean": 262975,
+      "calldataBytes": 6180,
+      "ml65Cached": 1213328,
+      "ml65CachedCalldata": 3844
+    },
+    {
+      "name": "migrate",
+      "lean": 337781,
+      "calldataBytes": 6180,
+      "ml65Cached": 1291040,
+      "ml65CachedCalldata": 3844
+    },
+    {
+      "name": "forward-native",
+      "lean": 277255,
+      "calldataBytes": 6180,
+      "ml65Cached": 1230512,
+      "ml65CachedCalldata": 3844
+    },
+    {
+      "name": "forward-erc20",
+      "lean": 302785,
+      "calldataBytes": 6212,
+      "ml65Cached": 1257818,
+      "ml65CachedCalldata": 3876
+    },
+    {
+      "name": "forward-erc721",
+      "lean": 310984,
+      "calldataBytes": 6212,
+      "ml65Cached": 1266772,
+      "ml65CachedCalldata": 3876
+    },
+    {
+      "name": "destination-send-erc20",
+      "lean": 279445,
+      "calldataBytes": 6244,
+      "ml65Cached": 1233268,
+      "ml65CachedCalldata": 3908
+    },
+    {
+      "name": "destination-send-erc721",
+      "lean": 266147,
+      "calldataBytes": 6244,
+      "ml65Cached": 1218602,
+      "ml65CachedCalldata": 3908
+    }
+  ],
+  "totals": {
+    "operations": 3969077,
+    "ml65Cached": 16371206,
+    "ml65Setup": 33054240,
+    "leanSetup": 0,
+    "shared": 6030212,
+    "sharedMl65": 13994793
+  }
+}

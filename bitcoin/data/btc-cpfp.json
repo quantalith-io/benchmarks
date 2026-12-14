@@ -1,0 +1,37 @@
+{
+  "schema": "quantalith.btc.cpfp.v1",
+  "status": "PASS",
+  "network": "regtest",
+  "nodeVersion": "/Satoshi:32.1.0/",
+  "peers": 0,
+  "scheme": "PQSB-P2WSH-tags",
+  "authorLevel": 64,
+  "attempts": 7240,
+  "parentVbytes": 1180,
+  "parentFeeSats": 2000,
+  "packageSimulation": true,
+  "parentProofCount": 1,
+  "parentSubmitCalls": 1,
+  "receiver": "P2WPKH",
+  "stages": [
+    {
+      "childFeeSats": 4000,
+      "childVbytes": 110,
+      "totalSats": 6000,
+      "totalVbytes": 1290
+    },
+    {
+      "childFeeSats": 10000,
+      "childVbytes": 110,
+      "totalSats": 12000,
+      "totalVbytes": 1290
+    }
+  ],
+  "parentWitnessUnchanged": true,
+  "childReplaced": true,
+  "originalChildExcluded": true,
+  "finalAggregateFeeSats": 12000,
+  "confirmedTogether": true,
+  "productionEnabled": false,
+  "pqReceiver": false
+}

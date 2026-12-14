@@ -1,0 +1,31 @@
+{
+  "network": "regtest",
+  "level": 72,
+  "sharedWitness": true,
+  "physical": false,
+  "fullRollbackProtected": false,
+  "production": false,
+  "deposit": 1000000,
+  "steps": [
+    {
+      "conventionalRecipientSat": "400000",
+      "experimentalChangeSat": "598000",
+      "changeIndex": 0,
+      "commercialSecurity": false,
+      "fee": 2000,
+      "vbytes": 1223,
+      "status": "CONFIRMED",
+      "confirmations": 2
+    },
+    {
+      "conventionalRecipientSat": "200000",
+      "experimentalChangeSat": "396000",
+      "changeIndex": 0,
+      "commercialSecurity": false,
+      "fee": 2000,
+      "vbytes": 1223,
+      "status": "CONFIRMED",
+      "confirmations": 2
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "before": 9,
+  "requests": 1,
+  "missingRefused": true,
+  "concurrentRefused": true,
+  "restoredRefused": true,
+  "jointRollbackDetected": false,
+  "rollbackSigningAttempted": false
+}

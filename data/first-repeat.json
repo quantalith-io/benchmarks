@@ -1,0 +1,32 @@
+[
+  {
+    "scheme": "LMS",
+    "verifier": 431585,
+    "account": 1128068,
+    "payments": [
+      {
+        "gasUsed": 366844,
+        "calldataBytes": 2884
+      },
+      {
+        "gasUsed": 329063,
+        "calldataBytes": 2884
+      }
+    ]
+  },
+  {
+    "scheme": "leanSPHINCS",
+    "verifier": 1244672,
+    "account": 949678,
+    "payments": [
+      {
+        "gasUsed": 284317,
+        "calldataBytes": 6020
+      },
+      {
+        "gasUsed": 252320,
+        "calldataBytes": 6020
+      }
+    ]
+  }
+]

@@ -1,0 +1,476 @@
+[
+  {
+    "n": 1,
+    "receipts": [
+      {
+        "name": "single-0",
+        "success": true,
+        "gasUsed": "296765",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-1",
+        "success": true,
+        "gasUsed": "279520",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-2",
+        "success": true,
+        "gasUsed": "279369",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-3",
+        "success": true,
+        "gasUsed": "279678",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-4",
+        "success": true,
+        "gasUsed": "279744",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-5",
+        "success": true,
+        "gasUsed": "279643",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-6",
+        "success": true,
+        "gasUsed": "279767",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-7",
+        "success": true,
+        "gasUsed": "279602",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-8",
+        "success": true,
+        "gasUsed": "279596",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-9",
+        "success": true,
+        "gasUsed": "279659",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-10",
+        "success": true,
+        "gasUsed": "279652",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-11",
+        "success": true,
+        "gasUsed": "279666",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-12",
+        "success": true,
+        "gasUsed": "279690",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-13",
+        "success": true,
+        "gasUsed": "279643",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-14",
+        "success": true,
+        "gasUsed": "279565",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-15",
+        "success": true,
+        "gasUsed": "279511",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-16",
+        "success": true,
+        "gasUsed": "279826",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-17",
+        "success": true,
+        "gasUsed": "279597",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-18",
+        "success": true,
+        "gasUsed": "279338",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-19",
+        "success": true,
+        "gasUsed": "279421",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-20",
+        "success": true,
+        "gasUsed": "279701",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-21",
+        "success": true,
+        "gasUsed": "279763",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-22",
+        "success": true,
+        "gasUsed": "279869",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-23",
+        "success": true,
+        "gasUsed": "279715",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-24",
+        "success": true,
+        "gasUsed": "279479",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-25",
+        "success": true,
+        "gasUsed": "279683",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-26",
+        "success": true,
+        "gasUsed": "279752",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-27",
+        "success": true,
+        "gasUsed": "279494",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-28",
+        "success": true,
+        "gasUsed": "279620",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-29",
+        "success": true,
+        "gasUsed": "279599",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-30",
+        "success": true,
+        "gasUsed": "279696",
+        "calldataBytes": 6212
+      },
+      {
+        "name": "single-31",
+        "success": true,
+        "gasUsed": "279693",
+        "calldataBytes": 6212
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "receipts": [
+      {
+        "name": "order",
+        "success": false,
+        "gasUsed": "257040",
+        "calldataBytes": 6276
+      },
+      {
+        "name": "amount",
+        "success": false,
+        "gasUsed": "257040",
+        "calldataBytes": 6276
+      },
+      {
+        "name": "count",
+        "success": false,
+        "gasUsed": "256090",
+        "calldataBytes": 6244
+      },
+      {
+        "name": "no-pq",
+        "success": false,
+        "gasUsed": "65819",
+        "calldataBytes": 612
+      },
+      {
+        "name": "no-ec",
+        "success": false,
+        "gasUsed": "254100",
+        "calldataBytes": 6180
+      },
+      {
+        "name": "bad-pq",
+        "success": false,
+        "gasUsed": "127708",
+        "calldataBytes": 6276
+      },
+      {
+        "name": "batch",
+        "success": true,
+        "gasUsed": "332530",
+        "calldataBytes": 6276
+      },
+      {
+        "name": "replay",
+        "success": false,
+        "gasUsed": "257040",
+        "calldataBytes": 6276
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "receipts": [
+      {
+        "name": "order",
+        "success": false,
+        "gasUsed": "259030",
+        "calldataBytes": 6340
+      },
+      {
+        "name": "amount",
+        "success": false,
+        "gasUsed": "259030",
+        "calldataBytes": 6340
+      },
+      {
+        "name": "count",
+        "success": false,
+        "gasUsed": "258080",
+        "calldataBytes": 6308
+      },
+      {
+        "name": "no-pq",
+        "success": false,
+        "gasUsed": "66615",
+        "calldataBytes": 676
+      },
+      {
+        "name": "no-ec",
+        "success": false,
+        "gasUsed": "256090",
+        "calldataBytes": 6244
+      },
+      {
+        "name": "bad-pq",
+        "success": false,
+        "gasUsed": "128508",
+        "calldataBytes": 6340
+      },
+      {
+        "name": "batch",
+        "success": true,
+        "gasUsed": "402910",
+        "calldataBytes": 6340
+      },
+      {
+        "name": "replay",
+        "success": false,
+        "gasUsed": "259030",
+        "calldataBytes": 6340
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "receipts": [
+      {
+        "name": "order",
+        "success": false,
+        "gasUsed": "262890",
+        "calldataBytes": 6468
+      },
+      {
+        "name": "amount",
+        "success": false,
+        "gasUsed": "262890",
+        "calldataBytes": 6468
+      },
+      {
+        "name": "count",
+        "success": false,
+        "gasUsed": "261940",
+        "calldataBytes": 6436
+      },
+      {
+        "name": "no-pq",
+        "success": false,
+        "gasUsed": "68220",
+        "calldataBytes": 804
+      },
+      {
+        "name": "no-ec",
+        "success": false,
+        "gasUsed": "259950",
+        "calldataBytes": 6372
+      },
+      {
+        "name": "bad-pq",
+        "success": false,
+        "gasUsed": "130118",
+        "calldataBytes": 6468
+      },
+      {
+        "name": "batch",
+        "success": true,
+        "gasUsed": "544301",
+        "calldataBytes": 6468
+      },
+      {
+        "name": "replay",
+        "success": false,
+        "gasUsed": "262890",
+        "calldataBytes": 6468
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "receipts": [
+      {
+        "name": "order",
+        "success": false,
+        "gasUsed": "270400",
+        "calldataBytes": 6724
+      },
+      {
+        "name": "amount",
+        "success": false,
+        "gasUsed": "270400",
+        "calldataBytes": 6724
+      },
+      {
+        "name": "count",
+        "success": false,
+        "gasUsed": "269450",
+        "calldataBytes": 6692
+      },
+      {
+        "name": "no-pq",
+        "success": false,
+        "gasUsed": "71394",
+        "calldataBytes": 1060
+      },
+      {
+        "name": "no-ec",
+        "success": false,
+        "gasUsed": "267460",
+        "calldataBytes": 6628
+      },
+      {
+        "name": "bad-pq",
+        "success": false,
+        "gasUsed": "133303",
+        "calldataBytes": 6724
+      },
+      {
+        "name": "batch",
+        "success": true,
+        "gasUsed": "826125",
+        "calldataBytes": 6724
+      },
+      {
+        "name": "replay",
+        "success": false,
+        "gasUsed": "270400",
+        "calldataBytes": 6724
+      }
+    ]
+  },
+  {
+    "n": 32,
+    "receipts": [
+      {
+        "name": "order",
+        "success": false,
+        "gasUsed": "285600",
+        "calldataBytes": 7236
+      },
+      {
+        "name": "amount",
+        "success": false,
+        "gasUsed": "285600",
+        "calldataBytes": 7236
+      },
+      {
+        "name": "count",
+        "success": false,
+        "gasUsed": "284650",
+        "calldataBytes": 7204
+      },
+      {
+        "name": "no-pq",
+        "success": false,
+        "gasUsed": "77731",
+        "calldataBytes": 1572
+      },
+      {
+        "name": "no-ec",
+        "success": false,
+        "gasUsed": "282720",
+        "calldataBytes": 7140
+      },
+      {
+        "name": "bad-pq",
+        "success": false,
+        "gasUsed": "139665",
+        "calldataBytes": 7236
+      },
+      {
+        "name": "oversize",
+        "success": false,
+        "gasUsed": "286550",
+        "calldataBytes": 7268
+      },
+      {
+        "name": "last-unfunded",
+        "success": false,
+        "gasUsed": "1410538",
+        "calldataBytes": 7236
+      },
+      {
+        "name": "batch",
+        "success": true,
+        "gasUsed": "1390639",
+        "calldataBytes": 7236
+      },
+      {
+        "name": "replay",
+        "success": false,
+        "gasUsed": "285600",
+        "calldataBytes": 7236
+      }
+    ]
+  }
+]
